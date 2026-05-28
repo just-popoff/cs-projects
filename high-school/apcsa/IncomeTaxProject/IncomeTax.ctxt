@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=IncomeTax
+comment0.text=\r\n\ Income\ Tax\ shows\ how\ the\ progressive\ tax\ is\ calculated\ for\ an\ single\ individual\ (\ from\ \ \ http\://www.moneychimp.com/features/tax_BRACKETs.htm\ \ \ )\ \r\n\ Using\ the\ constants\ below,\ create\ a\ program\ that\ calculates\ the\ tax\ for\ a\ Single\ taxpayer.\ The\ government\ periodically\ makes\ changes\ to\ values\ defined\r\n\ by\ the\ constants,\ so\ be\ sure\ to\ use\ the\ constants\ in\ such\ a\ way,\ that\ if\ they\ are\ changed,\ the\ program\ will\ calculate\ the\ tax\ correctly.\r\n
+comment1.params=taxableIncome
+comment1.target=double\ taxBracket(double)
+comment1.text=\ precondition\:\ taxableIncome\ >\=\ 0\r\n\ @return\ the\ percentage\ of\ the\ top\ tax\ bracket\ for\ which\ taxableIncome\ qualifies.\r\n
+comment2.params=taxableIncome
+comment2.target=double\ taxOwed(double)
+comment2.text=\ precondition\:\ taxableIncome\ >\=\ 0\r\n\ @return\ the\ amount\ of\ tax\ that\ taxableIncome\ indicates.\r\n
+comment3.params=taxableIncome
+comment3.target=double\ percentageOfIncome(double)
+comment3.text=\ precondition\:\ taxableIncome\ >\=\ 0\r\n\ @return\ the\ percentage\ your\ taxableIncome\ you\ pay\ in\ tax.\r\n
+numComments=4

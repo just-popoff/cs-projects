@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Pet
+comment0.text=\ Project\:\ Learning\ Inheritence\ \r\n\ Author\:\ Justin\ Popoff\r\n\ Date\:\ 9/3/19\r\n\ Period\:\ 4\r\nHow\ to\ Start\:\ To\ test\ code\ use\ PetRunner
+comment1.params=nm
+comment1.target=Pet(java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ speak()
+comment3.params=
+comment3.target=int\ getLicenseID()
+comment4.params=
+comment4.target=int\ findNextID()
+numComments=5

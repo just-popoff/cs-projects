@@ -1,0 +1,30 @@
+#BlueJ class context
+comment0.target=ArrayPractice
+comment0.text=\ This\ class\ is\ designed\ to\ help\ students\ have\ some\ practice\ implementing\r\n\ The\ typical\ one\ dimensional\ array\ tasks\ required\ by\ the\ AP\ FRQs\r\n\ Author\:\ Justin\ Popoff\r\n\ Date\:\ January\ 17,\ 2020\r\n
+comment1.params=
+comment1.target=ArrayPractice()
+comment10.params=args
+comment10.target=void\ main(java.lang.String[])
+comment2.params=arrGiven
+comment2.target=ArrayPractice(int[])
+comment3.params=
+comment3.target=int\ arrMax()
+comment3.text=arrayMax\:\ \ find\ the\ largest\ value\ in\ the\ given\ array
+comment4.params=
+comment4.target=int\ arrMin()
+comment4.text=arrayMin\:\ \ find\ the\ smallest\ value\ in\ the\ given\ array
+comment5.params=
+comment5.target=double\ arrMean()
+comment5.text=arrayMean\:\ \ find\ the\ mean\ of\ the\ values\ in\ the\ given\ array
+comment6.params=
+comment6.target=int\ arrRange()
+comment6.text=\ arrRange\:\ \ find\ the\ distance\ between\ the\ max\ and\ min\ values\ \r\n\ \ \ \ \ \ \ \ \ \ \ \ of\ the\ given\ array\r\n
+comment7.params=start\ end
+comment7.target=int\ arrMaxSegment(int,\ int)
+comment7.text=\ arrMaxSegment\:\ \ find\ the\ maximum\ value\ within\ a\ part\ of\ an\ array\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ start\ is\ the\ item\ number\ where\ the\ search\ starts\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ end\ is\ the\ last\ item\ number\ searched\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ 0\ <\=\ start\ <\ end\ <\ arr.length\r\n
+comment8.params=
+comment8.target=int\ arrMode()
+comment8.text=\ arrMode\:\ \ find\ the\ value\ that\ appears\ most\ often\ in\ the\ given\ array\r\nbecause\ this\ is\ more\ difficult,\ it\ is\ optional
+comment9.params=
+comment9.target=boolean\ isOrdered()
+numComments=11

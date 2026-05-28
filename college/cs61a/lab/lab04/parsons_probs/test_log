@@ -1,0 +1,31 @@
+=====================================================================
+Assignment: Lab 4
+OK, version v1.18.1
+=====================================================================
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Running tests
+
+---------------------------------------------------------------------
+Doctests for line_stepper
+
+Traceback (most recent call last):
+  File "C:\Python\Python390\lib\importlib\__init__.py", line 169, in reload
+    _bootstrap._exec(spec, module)
+  File "<frozen importlib._bootstrap>", line 613, in _exec
+  File "<frozen importlib._bootstrap_external>", line 786, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 923, in get_code
+  File "<frozen importlib._bootstrap_external>", line 853, in source_to_code
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "C:\Users\popof\OneDrive\Documents\cs61a\lab\lab04\parsons_probs\line_stepper.py", line 15
+    if start == 0 and k == :
+                           ^
+SyntaxError: invalid syntax
+
+---------------------------------------------------------------------
+Test summary
+    0 test cases passed before encountering first failed test case
+
+Backup... 0.0% completeBackup... 100% complete
+[32mBackup successful for user: justinpopoff@berkeley.edu[0m
+

@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Quadrilateral
+comment0.text=\ \r\n\ Project\:\ Geometry\ Project\r\n\ Name\:\ Justin\ Popoff\r\n\ Date\:\ 9/16/19\r\n\ Period\:\ 4\r\n\ How\ to\ Start\:\ run\ main\ in\ QuadFrame\r\n
+comment1.params=v1\ v2\ v3\ v4
+comment1.target=Quadrilateral(Point,\ Point,\ Point,\ Point)
+numComments=2

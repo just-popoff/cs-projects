@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=Bin
+comment1.params=
+comment1.target=java.lang.String\ toString()
+comment10.params=
+comment10.target=int\ bin2int()
+comment2.params=
+comment2.target=Binary\ not()
+comment3.params=rhs
+comment3.target=Binary\ or(Binary)
+comment4.params=rhs
+comment4.target=Binary\ and(Binary)
+comment5.params=rhs
+comment5.target=Binary\ add(Binary)
+comment6.params=
+comment6.target=Binary\ rotateLeft()
+comment7.params=
+comment7.target=Binary\ rotateRight()
+comment8.params=
+comment8.target=Binary\ twosComplement()
+comment9.params=num
+comment9.target=Binary\ int2bin(int)
+numComments=11

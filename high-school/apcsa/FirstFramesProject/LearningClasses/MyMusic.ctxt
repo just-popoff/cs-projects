@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=MyMusic
+comment1.params=sT\ gen\ len\ rat
+comment1.target=MyMusic(java.lang.String,\ java.lang.String,\ double,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getST()
+comment3.params=
+comment3.target=java.lang.String\ getGen()
+comment4.params=
+comment4.target=double\ getLen()
+comment5.params=
+comment5.target=int\ getRat()
+comment6.params=
+comment6.target=java.lang.String\ toString()
+numComments=7

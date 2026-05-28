@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=WoodenPencil
+comment0.text=\ Project\:\ Pencil\ Project\ \r\n\ Date\:\ 8/21/2019\r\n\ Author\:\ Justin\ Popoff\r\n\ Period\:\ 4\r\nHow\ to\ Start\ the\ Project\:\ Run\ the\ PencilRunner\ main
+comment1.params=len\ isShrp\ numLW
+comment1.target=WoodenPencil(double,\ boolean,\ int)
+comment2.params=
+comment2.target=WoodenPencil()
+comment3.params=
+comment3.target=java.lang.String\ toString()
+comment4.params=
+comment4.target=void\ sharpen()
+comment5.params=
+comment5.target=void\ writeLine()
+comment6.params=p
+comment6.target=boolean\ equals(WoodenPencil)
+comment7.params=
+comment7.target=double\ getLength()
+comment8.params=
+comment8.target=boolean\ isSharp()
+numComments=9

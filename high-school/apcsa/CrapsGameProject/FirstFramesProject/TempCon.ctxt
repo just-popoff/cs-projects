@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=TempCon
+comment1.params=title
+comment1.target=TempCon(java.lang.String)
+comment2.params=e
+comment2.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment3.params=args
+comment3.target=void\ main(java.lang.String[])
+comment4.params=faren
+comment4.target=int\ converter(int)
+numComments=5

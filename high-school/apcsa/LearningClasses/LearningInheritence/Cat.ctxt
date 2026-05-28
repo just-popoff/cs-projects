@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=Cat
+comment0.text=\ Project\:\ Learning\ Inheritence\ \r\n\ Author\:\ Justin\ Popoff\r\n\ Date\:\ 9/3/19\r\n\ Period\:\ 4\r\nHow\ to\ Start\:\ To\ test\ code\ use\ PetRunner
+comment1.params=nm\ brd
+comment1.target=Cat(java.lang.String,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ speak()
+numComments=3

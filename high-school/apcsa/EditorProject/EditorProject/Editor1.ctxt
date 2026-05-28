@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=Editor1
+comment1.params=before\ after
+comment1.target=Editor1(java.lang.String,\ java.lang.String)
+comment10.params=
+comment10.target=Ed\ homeKey()
+comment11.params=
+comment11.target=Ed\ endKey()
+comment12.params=args
+comment12.target=void\ main(java.lang.String[])
+comment2.params=
+comment2.target=java.lang.String\ toString()
+comment3.params=
+comment3.target=java.lang.String\ getBefore()
+comment4.params=
+comment4.target=java.lang.String\ getAfter()
+comment5.params=
+comment5.target=Editor1\ rightArrow()
+comment6.params=
+comment6.target=Ed\ leftArrow()
+comment7.params=
+comment7.target=Ed\ delete()
+comment8.params=
+comment8.target=Ed\ backspace()
+comment9.params=c
+comment9.target=Ed\ insertString(java.lang.String)
+numComments=13

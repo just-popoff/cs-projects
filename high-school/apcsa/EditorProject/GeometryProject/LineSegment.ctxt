@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=LineSegment
+comment0.text=\ \r\n\ Project\:\ Geometry\ Project\r\n\ Name\:\ Justin\ Popoff\r\n\ Date\:\ 9//19\r\n\ Period\:\ 4\r\n\ How\ to\ Start\:\ run\ main\ in\ LineSegmentFrame\r\n
+comment1.params=p1\ p2
+comment1.target=LineSegment(Point,\ Point)
+comment2.params=
+comment2.target=Point\ getEndPoint1()
+comment3.params=
+comment3.target=Point\ getEndPoint2()
+comment4.params=
+comment4.target=double\ length()
+comment5.params=
+comment5.target=double\ slope()
+comment6.params=
+comment6.target=Point\ midPoint()
+comment7.params=
+comment7.target=java.lang.String\ toString()
+numComments=8

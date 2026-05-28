@@ -1,0 +1,13 @@
+def has_subseq(n, seq): #0given
+if !BLANK:  #1given #blankn == seq
+return True #2given
+if !BLANK:  #1given #blankn < seq
+return False #2given
+if !BLANK:  #1given #blankn % 10 == seq % 10
+return !BLANK  #2given #blankhas_subseq(n // 10, seq // 10)
+return has_subseq(!BLANK) or !BLANK  #1given #blankn // 10, seq #blankFalse
+without = has_subseq(!BLANK)
+print('DEBUG:', !BLANK)
+print('DEBUG:', !BLANK)
+# !BLANK
+# !BLANK

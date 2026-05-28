@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=MyMathRunner
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=
+comment2.target=void\ testSumOfSquares()
+comment3.params=
+comment3.target=void\ testMyFactorial()
+comment4.params=
+comment4.target=void\ testSumOfRecip()
+comment5.params=
+comment5.target=void\ first100Prime()
+comment6.params=
+comment6.target=void\ testRowOfStars()
+comment6.text=public\ static\ void\ testBigPrime()\r\n\ \ \ \ {\r\n\ \ \ \ \ \ \ \ int\ bigPrimeOut\ \=\ bigPrime(10000);\r\n\ \ \ \ \ \ \ \ System.out.println("Results\ from\ bigPrime()");\r\n\ \ \ \ \ \ \ \ System.out.println("------------------------------");\r\n\ \ \ \ \ \ \ \ System.out.println("Expected\:\ 10007\ Actual\:\ "\ +\ bigPrimeOut);\r\n\ \ \ \ \ \ \ \ System.out.println();\r\n}
+comment7.params=
+comment7.target=void\ testTimesTables()
+comment8.params=
+comment8.target=void\ first4Perfect()
+numComments=9
